@@ -6,6 +6,7 @@ Repo ini berisi seluruh tugas dan asesmen dari kelas **Belajar Dasar Pemrograman
 
 ## 📂 Struktur Folder
 
+```text
 SUBMISSION-DICODING---Belajar-Dasar-Pemrograman-JavaScript
 │
 └── final-assessment/
@@ -16,7 +17,7 @@ SUBMISSION-DICODING---Belajar-Dasar-Pemrograman-JavaScript
     ├── optional-05-recursive/
     ├── optional-06-full-coverage-testing/
     └── optional-07-real-world-scenario/
-
+```
 ---
 
 ## 📁 01 — Writing Comments
