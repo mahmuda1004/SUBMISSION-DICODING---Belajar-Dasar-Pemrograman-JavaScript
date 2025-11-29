@@ -96,7 +96,9 @@ Kasus dunia nyata: sistem pengelolaan pesanan restoran.
 
 **Isi:**  
 - instruksi.md  
-- file JS lainnya  
+- main.js
+- orders.js
+- package.json
 
 ---
 
